@@ -1,0 +1,613 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f4f8ff;
+color:#222;
+line-height:1.7;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+}
+
+ul{
+padding-left:20px;
+}
+
+/* =========================
+   LOADER
+========================= */
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+background:linear-gradient(135deg,#0f172a,#2563eb);
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:99999;
+}
+
+.loader-content{
+text-align:center;
+color:white;
+}
+
+.spinner{
+width:90px;
+height:90px;
+border:6px solid rgba(255,255,255,.2);
+border-top:6px solid white;
+border-radius:50%;
+animation:spin 1s linear infinite;
+margin:auto;
+margin-bottom:20px;
+}
+
+@keyframes spin{
+100%{
+transform:rotate(360deg);
+}
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+position:sticky;
+top:0;
+z-index:999;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(15,23,42,.95);
+backdrop-filter:blur(12px);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:white;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#87ceeb;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+padding:80px 20px;
+text-align:center;
+background:linear-gradient(135deg,#0f172a,#2563eb);
+color:white;
+}
+
+.hero-content{
+max-width:1000px;
+margin:auto;
+}
+
+.profile-pic{
+width:220px;
+height:220px;
+object-fit:cover;
+border-radius:50%;
+border:6px solid white;
+box-shadow:0 0 30px rgba(255,255,255,.4);
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero h3{
+font-size:24px;
+margin-bottom:15px;
+}
+
+#typing{
+color:#87CEEB;
+font-weight:700;
+}
+
+.hero p{
+max-width:800px;
+margin:auto;
+font-size:18px;
+}
+
+.hero-btns{
+margin-top:30px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 28px;
+background:white;
+color:#2563eb;
+font-weight:600;
+border-radius:30px;
+margin:10px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+.btn-outline{
+background:transparent;
+border:2px solid white;
+color:white;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+max-width:1100px;
+margin:40px auto;
+padding:40px;
+background:white;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.card h2{
+text-align:center;
+margin-bottom:25px;
+color:#2563eb;
+}
+
+/* =========================
+   INFO GRID
+========================= */
+
+.info-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.info-grid div{
+padding:15px;
+background:#f8fbff;
+border-left:4px solid #2563eb;
+border-radius:10px;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skill-box{
+margin-bottom:25px;
+}
+
+.skill-title{
+display:flex;
+justify-content:space-between;
+margin-bottom:8px;
+font-weight:600;
+}
+
+.progress{
+height:15px;
+background:#ddd;
+border-radius:50px;
+overflow:hidden;
+}
+
+.progress-bar{
+width:0;
+height:100%;
+border-radius:50px;
+transition:width 2s ease;
+}
+
+.python{
+background:#16a34a;
+}
+
+.html{
+background:#2563eb;
+}
+
+.video{
+background:#dc2626;
+}
+
+.photoshop{
+background:#0ea5e9;
+}
+
+.graphics{
+background:#9333ea;
+}
+
+.support{
+background:#14b8a6;
+}
+
+.electrical{
+background:#f59e0b;
+}
+
+.footwear{
+background:#8b5cf6;
+}
+
+/* =========================
+   TIMELINE
+========================= */
+
+.timeline{
+position:relative;
+margin-top:20px;
+}
+
+.timeline-item{
+background:#f8fbff;
+padding:20px;
+margin-bottom:20px;
+border-left:5px solid #2563eb;
+border-radius:12px;
+transition:.3s;
+}
+
+.timeline-item:hover{
+transform:translateX(8px);
+box-shadow:0 8px 20px rgba(37,99,235,.15);
+}
+
+.timeline-item h3{
+color:#2563eb;
+margin-bottom:8px;
+}
+
+.timeline-item h4{
+margin-bottom:10px;
+}
+
+/* =========================
+   EXPERIENCE
+========================= */
+
+.experience-box{
+background:#f8fbff;
+padding:25px;
+margin-bottom:25px;
+border-radius:15px;
+border-left:5px solid #2563eb;
+transition:.3s;
+}
+
+.experience-box:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.experience-box h3{
+color:#2563eb;
+margin-bottom:8px;
+}
+
+.experience-box h4{
+margin-bottom:10px;
+}
+
+/* =========================
+   EDUCATION
+========================= */
+
+.edu-box{
+background:#f8fbff;
+padding:20px;
+margin-bottom:20px;
+border-radius:15px;
+border-left:5px solid #2563eb;
+}
+
+.edu-box h3{
+color:#2563eb;
+margin-bottom:10px;
+}
+
+/* =========================
+   LIST STYLE
+========================= */
+
+.list{
+margin-top:15px;
+}
+
+.list li{
+margin-bottom:12px;
+padding:12px;
+background:#f8fbff;
+border-radius:10px;
+list-style:none;
+border-left:4px solid #2563eb;
+}
+
+/* =========================
+   ACHIEVEMENT
+========================= */
+
+.achievement{
+padding:18px;
+background:#f8fbff;
+border-left:5px solid #f59e0b;
+border-radius:12px;
+font-weight:600;
+}
+
+/* =========================
+   INTERESTS
+========================= */
+
+.interest-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.interest-grid span{
+padding:15px;
+background:#f8fbff;
+border-radius:12px;
+text-align:center;
+font-weight:500;
+transition:.3s;
+}
+
+.interest-grid span:hover{
+background:#2563eb;
+color:white;
+transform:translateY(-5px);
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.social-links{
+margin-top:25px;
+text-align:center;
+}
+
+.social-links a{
+width:65px;
+height:65px;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+background:#2563eb;
+color:white;
+font-size:28px;
+border-radius:50%;
+margin:8px;
+transition:.3s;
+box-shadow:0 5px 15px rgba(37,99,235,.3);
+}
+
+.social-links a:hover{
+transform:translateY(-8px) scale(1.1);
+}
+
+.social-links a:nth-child(2){
+background:#1877F2;
+}
+
+.social-links a:nth-child(3){
+background:#FF0000;
+}
+
+.social-links a:nth-child(4){
+background:#16a34a;
+}
+
+.social-links a:nth-child(5){
+background:#25D366;
+}
+
+/* =========================
+   WHATSAPP FLOATING BUTTON
+========================= */
+
+.whatsapp-support{
+position:fixed;
+right:25px;
+bottom:25px;
+width:70px;
+height:70px;
+background:#25D366;
+color:white;
+font-size:34px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+box-shadow:0 0 25px rgba(37,211,102,.5);
+z-index:999;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.1);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+margin-top:60px;
+padding:40px 20px;
+text-align:center;
+background:#0f172a;
+color:white;
+}
+
+footer h2{
+margin-bottom:10px;
+}
+
+footer p{
+opacity:.9;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-track{
+background:#ddd;
+}
+
+::-webkit-scrollbar-thumb{
+background:#2563eb;
+border-radius:20px;
+}
+
+/* =========================
+   FADE ANIMATION
+========================= */
+
+.card{
+animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+header{
+flex-direction:column;
+padding:20px;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+display:inline-block;
+margin:8px;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+.hero h3{
+font-size:20px;
+}
+
+.profile-pic{
+width:180px;
+height:180px;
+}
+
+.card{
+margin:20px;
+padding:25px;
+}
+
+}
+
+@media(max-width:600px){
+
+.hero{
+padding:60px 15px;
+}
+
+.hero h1{
+font-size:28px;
+}
+
+.hero p{
+font-size:15px;
+}
+
+.btn{
+display:block;
+margin:10px auto;
+max-width:220px;
+}
+
+.social-links a{
+width:55px;
+height:55px;
+font-size:24px;
+}
+
+.whatsapp-support{
+width:60px;
+height:60px;
+font-size:28px;
+}
+
+}
